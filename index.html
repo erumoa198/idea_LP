@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
@@ -8,8 +8,8 @@
     <meta http-equiv="Expires" content="0">
 
     <!-- SEO最適化メタタグ -->
-    <title>【介護施設専門】Googleマップ検索対策・MEO対策サービス | 月額16,500円〜上位表示実現</title>
-    <meta name="description" content="老人ホーム紹介10年以上の実績で培った知見で、Googleマップ検索で上位表示を実現。介護施設・老人ホーム専門だからわかる「探す人の気持ち」。月額16,500円から。Googleビジネスプロフィール最適化・口コミ管理・写真更新を代行。横浜・大阪対応。無料相談受付中。">
+    <title>【介護施設専門】Googleマップ検索対策・MEO対策サービス | 月額4,800円〜上位表示実現</title>
+    <meta name="description" content="老人ホーム紹介10年以上の実績で培った知見で、Googleマップ検索で上位表示を実現。介護施設・老人ホーム専門だからわかる「探す人の気持ち」。月額4,800円から。Googleビジネスプロフィール最適化・口コミ管理・写真更新を代行。大阪対応。無料相談受付中。">
     <meta name="keywords" content="介護施設 MEO,老人ホーム Googleマップ,MEO対策 介護,Googleビジネスプロフィール 介護施設,介護 集客,老人ホーム 検索対策,介護施設 口コミ管理,Googleマップ 上位表示,地域 老人ホーム,WEBマーケティング 介護">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="株式会社イデア">
@@ -19,7 +19,7 @@
     <meta property="og:locale" content="ja_JP">
     <meta property="og:type" content="website">
     <meta property="og:title" content="【介護施設専門】Googleマップ検索対策で上位表示実現 | MEO対策サービス">
-    <meta property="og:description" content="老人ホーム探しは「家の近く」から。Googleマップで上位表示されなければ、選ばれません。介護業界10年以上の実績で、選ばれる施設に。月額16,500円〜無料相談受付中。">
+    <meta property="og:description" content="老人ホーム探しは「家の近く」から。Googleマップで上位表示されなければ、選ばれません。介護業界10年以上の実績で、選ばれる施設に。月額4,800円〜無料相談受付中。">
     <meta property="og:url" content="https://yourdomain.com/meo-service/">
     <meta property="og:site_name" content="株式会社イデア">
     <meta property="og:image" content="https://yourdomain.com/meo-service/image/ogp.png">
@@ -30,7 +30,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="【介護施設専門】Googleマップ検索対策で上位表示実現">
-    <meta name="twitter:description" content="老人ホーム探しは「家の近く」から。Googleマップで選ばれる施設に。月額16,500円〜">
+    <meta name="twitter:description" content="老人ホーム探しは「家の近く」から。Googleマップで選ばれる施設に。月額4,800円〜">
     <meta name="twitter:image" content="https://yourdomain.com/meo-service/image/ogp.png">
 
     <!-- AI検索最適化: 構造化データ -->
@@ -875,6 +875,10 @@
                 width: 100% !important;
                 height: 400px !important;
                 margin: 0 auto !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                padding: 0 !important;
                 padding: 40px 0 2rem 0 !important;
                 overflow: hidden !important;
                 z-index: 10 !important;
@@ -1004,13 +1008,13 @@
             }
 
             .search-story-overlay {
-                padding: 3rem 1rem !important;
-                min-height: 60vh !important;
+                padding: 1rem 0 !important;
+                min-height: 50vh !important;
                 display: block !important;
             }
 
             .search-story-overlay.animating {
-                padding: 2rem 1rem !important;
+                padding: 2rem 0 !important;
                 display: flex !important;
                 transform: translateY(-50%) !important;
                 background: rgba(0, 0, 0, 0.85) !important;
@@ -1019,32 +1023,90 @@
                 z-index: 1000 !important;
             }
 
+            /* 検索結果画像をスマホ幅いっぱいに */
+            .meo-result-example {
+                width: 100vw !important;
+                margin-left: calc(-50vw + 50%) !important;
+                margin-right: calc(-50vw + 50%) !important;
+                padding: 0 !important;
+                position: relative !important;
+                overflow: hidden !important;
+            }
+
+            .meo-result-img {
+                width: 100% !important;
+                height: auto !important;
+                border-radius: 0 !important;
+                display: block !important;
+                margin: 0 !important;
+            }
+
+            .meo-result-caption {
+                padding: 1rem !important;
+                margin: 0 1rem !important;
+            }
+
+
             .search-story-overlay.animation-finished {
                 position: relative !important;
                 transform: none !important;
-                width: 100% !important;
-                padding: 3rem 1rem 1rem 1rem !important;
+                width: 100vw !important;
+                margin-left: calc(-50vw + 50%) !important;
+                margin-right: calc(-50vw + 50%) !important;
+                padding: 2rem 0.75rem 1rem 0.75rem !important;
                 min-height: auto !important;
                 display: block !important;
+                box-sizing: border-box !important;
             }
 
             .search-story-overlay.animation-finished .search-story-fixed {
                 width: 100% !important;
                 max-width: 100% !important;
-                padding: 1rem !important;
-                margin: 0 !important;
+                padding: 0 !important;
+                margin: 0 auto !important;
                 transform: none !important;
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
             }
 
-            .search-story-overlay.animation-finished .search-auto-animation {
+            .search-story-overlay.animation-finished .search-auto-animation,
+            .search-story-overlay.animation-finished .search-animation {
                 width: 100% !important;
                 max-width: 100% !important;
                 transform: none !important;
+                box-sizing: border-box !important;
             }
 
             .search-story-overlay.animation-finished .meo-result-example {
-                width: 100% !important;
-                max-width: 100% !important;
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+            }
+
+            .search-story-overlay.animation-finished .meo-result-img {
+                margin: 0 auto !important;
+            }
+
+            /* アニメーション終了後のテキスト表示を確保 */
+            .search-story-overlay.animation-finished .search-animation-text {
+                flex: 1 !important;
+                min-width: 0 !important;
+                overflow: visible !important;
+            }
+
+            .search-story-overlay.animation-finished .search-typing-text {
+                white-space: nowrap !important;
+                overflow: visible !important;
+                text-overflow: clip !important;
+            }
+
+            .search-story-overlay.animation-finished .meo-result-example {
+                width: 100vw !important;
+                max-width: 100vw !important;
+                margin-left: calc(-50vw + 50%) !important;
+                margin-right: calc(-50vw + 50%) !important;
+                padding: 0 !important;
                 transform: scale(1) !important;
             }
 
@@ -1064,29 +1126,39 @@
             }
 
             .search-animation {
-                padding: 0.5rem 0.6rem 0.5rem 0.8rem !important;
+                padding: 0.6rem 0.7rem 0.6rem 0.9rem !important;
                 gap: 0.4rem !important;
                 width: 100% !important;
-                box-sizing: border-box;
+                box-sizing: border-box !important;
                 max-width: 100% !important;
+                min-height: 50px !important;
             }
 
             .search-animation-icon {
-                font-size: 1rem !important;
-                flex-shrink: 0;
+                font-size: 1.1rem !important;
+                flex-shrink: 0 !important;
             }
 
             .search-animation-text {
-                font-size: 0.8rem !important;
-                flex: 1;
-                min-width: 0;
+                font-size: 0.9rem !important;
+                flex: 1 !important;
+                min-width: 0 !important;
+                overflow: hidden !important;
+            }
+
+            .search-typing-text {
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                display: block !important;
+                max-width: 100% !important;
             }
 
             .search-animation-button {
-                padding: 0.4rem 0.7rem !important;
-                font-size: 0.75rem !important;
-                flex-shrink: 0;
-                white-space: nowrap;
+                padding: 0.45rem 0.8rem !important;
+                font-size: 0.8rem !important;
+                flex-shrink: 0 !important;
+                white-space: nowrap !important;
             }
 
             .meo-result-example {
@@ -1200,16 +1272,30 @@
                 margin-right: 1rem;
             }
             .meo-ranking-demo {
-                margin: -2rem 1rem 2rem 1rem !important;
+                margin: -2rem 0 2rem 0 !important;
                 padding: 1.5rem 1rem !important;
+                width: 100vw !important;
+                max-width: 100vw !important;
+                margin-left: calc(-50vw + 50%) !important;
+                margin-right: calc(-50vw + 50%) !important;
+                box-sizing: border-box !important;
+                border-radius: 0 !important;
             }
             .meo-ranking-title {
                 font-size: 1.1rem !important;
                 margin-bottom: 1.2rem !important;
             }
+            .meo-ranking-subtitle {
+                font-size: 0.9rem !important;
+            }
             .meo-comparison {
                 flex-direction: column !important;
                 gap: 1.5rem !important;
+                width: 100% !important;
+            }
+            .meo-state {
+                width: 100% !important;
+                max-width: 100% !important;
             }
             .meo-arrow {
                 transform: rotate(90deg) !important;
@@ -1221,8 +1307,9 @@
                 50% { transform: rotate(90deg) translateX(5px); }
             }
             .meo-map-visual {
-                padding: 1rem 0.5rem !important;
+                padding: 1rem 0.75rem !important;
                 min-height: 160px !important;
+                width: 100% !important;
             }
             .meo-ranking-item {
                 max-width: 100% !important;
@@ -1234,7 +1321,7 @@
                 font-size: 0.8rem !important;
             }
             .meo-ranking-name {
-                font-size: 0.8rem !important;
+                font-size: 0.85rem !important;
             }
             .hero-subtext {
                 padding: 0.875rem 1.25rem;
@@ -2309,8 +2396,8 @@
         /* スクロール矢印アニメーション */
         .scroll-arrow-wrapper {
             text-align: center;
-            margin: 3rem auto;
-            padding: 2rem 0;
+            margin: 1.5rem auto;
+            padding: 1rem 0;
             opacity: 0;
         }
 
@@ -2403,7 +2490,7 @@
         /* スクロールストーリー用ラッパー */
         .search-animation-wrapper {
             position: relative;
-            padding: 6rem 0 1rem 0;
+            padding: 3rem 0 1rem 0;
             margin-top: -3rem;
             background:
                 /* ドットパターン */
@@ -2463,6 +2550,25 @@
             animation: spotlightPulse 3s ease-in-out infinite;
         }
 
+            /* 検索結果画像をスマホ幅いっぱいに */
+            .meo-result-example {
+                width: 100vw !important;
+                margin-left: calc(-50vw + 50%) !important;
+                margin-right: calc(-50vw + 50%) !important;
+                padding: 0 !important;
+            }
+
+            .meo-result-img {
+                width: 100% !important;
+                height: auto !important;
+                border-radius: 0 !important;
+            }
+
+            .meo-result-caption {
+                padding: 1rem !important;
+            }
+
+
         @keyframes spotlightPulse {
             0%, 100% {
                 background:
@@ -2496,6 +2602,9 @@
             position: relative;
             z-index: 1;
             box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         .meo-result-title {
@@ -2526,6 +2635,8 @@
             max-width: 800px;
             margin: 0 auto 3rem auto;
             box-sizing: border-box;
+            display: flex;
+            justify-content: center;
         }
 
         /* 検索バー表示時 */
@@ -2588,6 +2699,9 @@
             margin: 2rem auto 0;
             text-align: center;
             box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         /* 検索結果表示時 - ポップに出現 */
@@ -4222,21 +4336,35 @@
 
             /* 検索アニメーション小サイズ調整 */
             .search-animation {
-                padding: 0.4rem 0.5rem 0.4rem 0.7rem !important;
-                gap: 0.3rem !important;
+                padding: 0.5rem 0.6rem 0.5rem 0.75rem !important;
+                gap: 0.35rem !important;
+                min-height: 48px !important;
             }
 
             .search-animation-icon {
-                font-size: 0.9rem !important;
+                font-size: 1rem !important;
+                flex-shrink: 0 !important;
             }
 
             .search-animation-text {
-                font-size: 0.75rem !important;
+                font-size: 0.85rem !important;
+                flex: 1 !important;
+                min-width: 0 !important;
+                overflow: hidden !important;
+            }
+
+            .search-typing-text {
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                display: block !important;
+                max-width: 100% !important;
             }
 
             .search-animation-button {
-                padding: 0.35rem 0.6rem !important;
+                padding: 0.4rem 0.7rem !important;
                 font-size: 0.7rem !important;
+                flex-shrink: 0 !important;
             }
 
             .effect-benefits {
@@ -4293,6 +4421,188 @@
             .nav-cta {
                 padding: 0.4rem 0.875rem;
                 font-size: 0.7rem;
+            }
+        }
+
+        /* =====================
+           390px以下（iPhone 12 Pro以下、iPhone SE等）用調整
+        ===================== */
+        @media (max-width: 390px) {
+            /* キャッチコピーの改行崩れ防止 */
+            body .hero h1.hero-catchphrase,
+            body h1.hero-catchphrase,
+            h1.hero-catchphrase {
+                font-size: 2.25rem !important;
+                line-height: 1.4 !important;
+                white-space: normal !important;
+                word-break: keep-all !important;
+            }
+
+            /* 検索バー全体を画面幅に合わせる */
+            .search-story-fixed {
+                padding: 0.75rem !important;
+            }
+
+            .search-animation {
+                padding: 0.5rem 0.6rem !important;
+                gap: 0.3rem !important;
+                min-height: 44px !important;
+                border-radius: 30px !important;
+            }
+
+            .search-animation-icon {
+                font-size: 0.9rem !important;
+                flex-shrink: 0 !important;
+            }
+
+            .search-animation-text {
+                font-size: 0.75rem !important;
+                flex: 1 !important;
+                min-width: 0 !important;
+                overflow: hidden !important;
+            }
+
+            .search-typing-text {
+                white-space: nowrap !important;
+                overflow: hidden !important;
+                text-overflow: ellipsis !important;
+                display: block !important;
+                max-width: 100% !important;
+            }
+
+            .search-animation-button {
+                padding: 0.35rem 0.6rem !important;
+                font-size: 0.65rem !important;
+                flex-shrink: 0 !important;
+                white-space: nowrap !important;
+            }
+
+            /* アニメーション終了後：検索バーを画面幅いっぱいに広げてキーワード表示 */
+            .search-story-overlay.animation-finished {
+                padding: 1.5rem 0.5rem 1rem 0.5rem !important;
+            }
+
+            .search-story-overlay.animation-finished .search-animation {
+                padding: 0.6rem 0.5rem 0.6rem 0.7rem !important;
+                gap: 0.4rem !important;
+            }
+
+            .search-story-overlay.animation-finished .search-animation-text {
+                font-size: 0.8rem !important;
+                overflow: visible !important;
+            }
+
+            .search-story-overlay.animation-finished .search-typing-text {
+                overflow: visible !important;
+                text-overflow: clip !important;
+            }
+
+            .search-story-overlay.animation-finished .search-animation-button {
+                padding: 0.4rem 0.5rem !important;
+                font-size: 0.6rem !important;
+            }
+
+            /* 補足テキストの改行調整 */
+            .search-tooltip {
+                padding: 0.75rem 1rem !important;
+                margin: 0.75rem 0 !important;
+            }
+
+            .tooltip-text {
+                font-size: 0.85rem !important;
+                line-height: 1.5 !important;
+            }
+
+            /* MEO比較ボックスを画面幅いっぱいに */
+            .meo-ranking-demo {
+                margin: -2rem 0 2rem 0 !important;
+                padding: 1.25rem 0.75rem !important;
+                width: 100vw !important;
+                max-width: 100vw !important;
+                margin-left: calc(-50vw + 50%) !important;
+                margin-right: calc(-50vw + 50%) !important;
+                box-sizing: border-box !important;
+                border-radius: 0 !important;
+            }
+
+            .meo-ranking-title {
+                font-size: 1rem !important;
+            }
+
+            .meo-ranking-subtitle {
+                font-size: 0.8rem !important;
+            }
+
+            .meo-state {
+                width: 100% !important;
+            }
+
+            .meo-map-visual {
+                padding: 0.75rem 0.5rem !important;
+            }
+
+            .meo-ranking-item {
+                padding: 0.5rem 0.6rem !important;
+            }
+
+            .meo-ranking-number {
+                width: 24px !important;
+                height: 24px !important;
+                font-size: 0.7rem !important;
+            }
+
+            .meo-ranking-name {
+                font-size: 0.75rem !important;
+            }
+
+            .meo-note {
+                font-size: 0.7rem !important;
+                padding: 0 0.5rem !important;
+            }
+
+            /* セクションタイトル調整 */
+            .section-title {
+                font-size: 1.35rem !important;
+            }
+
+            .section-description {
+                font-size: 0.8rem !important;
+            }
+        }
+
+        /* =====================
+           CTA料金補足テキストのスタイル
+        ===================== */
+        .cta-button-wrapper {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .cta-price-note {
+            font-size: 0.875rem;
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 0.25rem 0.75rem;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        .cta-price-note strong {
+            color: var(--google-red);
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            .cta-price-note {
+                font-size: 0.8rem;
+            }
+            .cta-price-note strong {
+                font-size: 1rem;
             }
         }
 
@@ -4686,15 +4996,19 @@
 
             <!-- CTAボタン（Googleマップ検索結果の変化の後） -->
             <div class="hero-cta-buttons" id="ctaButtons">
-                <a href="#contact" class="cta-button-image" aria-label="今すぐ無料相談する">
-                    <img src="image/5.png" alt="今すぐ無料相談する - 介護施設向けGoogleマップ検索対策の相談申し込みボタン" class="cta-button-img">
-                    <span class="sr-only">今すぐ無料相談する - 介護施設専門のGoogleマップ検索対策サービスについて相談</span>
-                </a>
+                <div class="cta-button-wrapper">
+                    <a href="#contact" class="cta-button-image" aria-label="今すぐ無料相談する">
+                        <img src="image/5.png" alt="今すぐ無料相談する - 介護施設向けGoogleマップ検索対策の相談申し込みボタン" class="cta-button-img">
+                        <span class="sr-only">今すぐ無料相談する - 介護施設専門のGoogleマップ検索対策サービスについて相談</span>
+                    </a>
+                    <p class="cta-price-note">月々<strong>¥4,800</strong>から対策可能！</p>
+                </div>
                 <a href="#pricing" class="cta-button-image" aria-label="料金プランを見る">
-                    <img src="image/6.png" alt="料金プランを見る - MEO対策サービスの料金詳細ボタン（月額16,500円〜）" class="cta-button-img">
-                    <span class="sr-only">料金プランを見る - 月額16,500円からのMEO対策プラン詳細</span>
+                    <img src="image/6.png" alt="料金プランを見る - MEO対策サービスの料金詳細ボタン（月額4,800円〜）" class="cta-button-img">
+                    <span class="sr-only">料金プランを見る - 月額4,800円からのMEO対策プラン詳細</span>
                 </a>
             </div>
+            
         </div>
     </section>
 
@@ -4868,9 +5182,9 @@
                     <img src="image/happiness.png" alt="ハピネス老人ホーム紹介センター" class="happiness-logo-img">
                 </div>
                 <div class="happiness-content">
-                    <h3 class="happiness-title">ハピネス老人ホーム大阪</h3>
+                    <h3 class="happiness-title">ハピネス老人ホーム紹介センター</h3>
                     <p class="happiness-description">
-                        横浜本社で10年以上の実績を持つ老人ホーム紹介事業のノウハウを活かし、<br class="pc-break">
+                        10年以上の実績を持つ老人ホーム紹介事業「ハピネス老人ホーム紹介センター」のノウハウを活かし、<br class="pc-break">
                         介護施設専門のWEBマーケティングサービスを展開しています。<br>
                         入居希望者やご家族がどのように施設を探すのか、実際のデータに基づいた戦略をご提供します。
                     </p>
@@ -4884,7 +5198,7 @@
                 <article class="strength-card">
                     <div class="strength-icon"><i class="fa-solid fa-building"></i></div>
                     <h3>介護施設専門<br>10年以上の実績</h3>
-                    <p>横浜で10年以上、老人ホーム紹介事業を運営。介護施設の集客課題を熟知したノウハウがあります。</p>
+                    <p>大阪・横浜で10年以上、老人ホーム紹介事業「ハピネス」を運営。介護施設の集客課題を熟知したノウハウがあります。</p>
                 </article>
 
                 <article class="strength-card">
@@ -4935,7 +5249,7 @@
                     <div class="pricing-name">ライトプラン</div>
                     <p class="pricing-desc">Googleマップ対策に特化</p>
                     <div class="pricing-price">
-                        <span class="pricing-amount">¥16,500</span>
+                        <span class="pricing-amount">¥4,800</span>
                         <span class="pricing-unit">/月（税込）</span>
                     </div>
                     <div class="pricing-features">
@@ -4995,7 +5309,7 @@
         <div class="container">
             <div class="cta-inline">
                 <h3 class="cta-inline-title">3ヶ月後の成果を<br>今から作りませんか？</h3>
-                <p class="cta-inline-text">月額16,500円から、継続的なサポートを開始できます</p>
+                <p class="cta-inline-text">月額4,800円から、継続的なサポートを開始できます</p>
                 <div class="cta-inline-buttons">
                     <a href="#contact" class="btn btn-primary btn-lg">
                         <i class="fa-solid fa-paper-plane"></i> 無料で相談する
@@ -5125,7 +5439,7 @@
                     </label>
                     <select class="form-select" name="plan">
                         <option value="">選択してください</option>
-                        <option value="light">ライトプラン（月額¥16,500）</option>
+                        <option value="light">ライトプラン（月額¥4,800）</option>
                         <option value="standard">WEBマーケティングプラン（月額¥220,000）</option>
                         <option value="premium">プレミアムプラン（月額¥300,000）</option>
                         <option value="undecided">まだ決めていない・相談したい</option>
